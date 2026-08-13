@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boat Service F.lli Amato — Brucoli (SR)</title>
+<meta name="description" content="Cantiere nautico a Brucoli (Siracusa): trasporto imbarcazioni, noleggio, varo, alaggio, rimessaggio invernale, officina, barche in vendita e parco boe. Tel. 333 1644252.">
+<link rel="canonical" href="https://boatserviceamato.it/">
+<meta name="robots" content="index, follow">
+<meta name="geo.region" content="IT-SR">
+<meta name="geo.placename" content="Brucoli, Siracusa">
+
+<!-- Open Graph (anteprima WhatsApp/Facebook) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Boat Service F.lli Amato">
+<meta property="og:title" content="Boat Service F.lli Amato — Cantiere nautico a Brucoli (SR)">
+<meta property="og:description" content="Trasporto, varo, alaggio, rimessaggio, officina, barche in vendita e parco boe sulla costa siracusana.">
+<meta property="og:url" content="https://boatserviceamato.it/">
+<meta property="og:locale" content="it_IT">
+<meta property="og:image" content="https://boatserviceamato.it/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Dati strutturati: attività locale -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"NauticalService",
+  "name":"Boat Service F.lli Amato",
+  "description":"Cantiere nautico a Brucoli (Siracusa): trasporto imbarcazioni, noleggio barche e gommoni, varo, alaggio, rimessaggio invernale, officina e parco boe.",
+  "url":"https://boatserviceamato.it/",
+  "telephone":"+39 333 1644252",
+  "image":"https://boatserviceamato.it/og-image.jpg",
+  "priceRange":"€€",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"Contrada Martello",
+    "addressLocality":"Brucoli",
+    "addressRegion":"SR",
+    "addressCountry":"IT"
+  },
+  "areaServed":"Brucoli, Augusta, Siracusa e costa siracusana",
+  "openingHoursSpecification":{
+    "@type":"OpeningHoursSpecification",
+    "dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens":"08:00",
+    "closes":"19:00"
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --abyss:#0a1e33;--deep:#0f2f4f;--sea:#1b6ca8;--foam:#a9d6e5;
+  --paper:#fbfaf6;--ink:#0a1e33;--brass:#c9a34e;--line:#e7e2d4;--sidebar-w:264px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.eyebrow,.nav-link,.btn,.logo{font-family:'Oswald',sans-serif;letter-spacing:.03em}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.app{display:flex;min-height:100vh}
+
+.sidebar{position:fixed;inset:0 auto 0 0;width:var(--sidebar-w);background:linear-gradient(180deg,#0b243c,#071527);color:#cde0ec;display:flex;flex-direction:column;z-index:40;transition:transform .28s ease}
+.brand{padding:1.8rem 1.5rem 1.4rem;border-bottom:1px solid rgba(169,214,229,.12)}
+.brand .logo{color:#fff;font-weight:700;font-size:1.35rem;text-transform:uppercase;line-height:1}
+.brand .logo b{color:var(--foam);display:block;font-size:.95rem;font-weight:500}
+.brand .place{font-family:'Inter';font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brass);margin-top:.7rem}
+nav{padding:1rem .8rem;flex:1;overflow-y:auto}
+.nav-link{display:flex;align-items:center;gap:.85rem;padding:.75rem .9rem;margin-bottom:.15rem;border-radius:4px;color:#aec6d6;font-size:.98rem;text-transform:uppercase;font-weight:500;cursor:pointer;transition:background .15s,color .15s;border-left:2px solid transparent}
+.nav-link:hover{background:rgba(169,214,229,.08);color:#fff}
+.nav-link.active{background:rgba(27,108,168,.28);color:#fff;border-left-color:var(--brass)}
+.nav-link svg{flex:none;stroke:currentColor}
+.side-foot{padding:1.2rem 1.5rem;border-top:1px solid rgba(169,214,229,.12);font-family:'Inter';font-size:.8rem}
+.side-foot a{color:var(--foam)}
+.wa-mini{display:inline-flex;gap:.4rem;align-items:center;margin-top:.6rem;color:#25d366;font-weight:600}
+
+.main{margin-left:var(--sidebar-w);flex:1;min-width:0}
+.topbar{display:none;align-items:center;gap:.8rem;padding:.9rem 1.2rem;background:var(--abyss);color:#fff;position:sticky;top:0;z-index:30}
+.burger{background:none;border:0;cursor:pointer;padding:.3rem}
+.burger svg{stroke:#fff}
+.topbar .logo{color:#fff;font-size:1.1rem;text-transform:uppercase}
+
+.view{display:none;animation:fade .4s ease}
+.view.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.wrap{width:min(980px,90vw);margin-inline:auto}
+.section{padding:4.5rem 0}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.78rem;text-transform:uppercase;color:var(--sea);font-weight:600;margin-bottom:1rem}
+.eyebrow::before{content:"";width:30px;height:1px;background:var(--brass)}
+h2.title{font-size:clamp(1.9rem,4.5vw,2.8rem);color:var(--deep);text-transform:uppercase;line-height:1.05;margin-bottom:1.4rem}
+.lead{max-width:60ch;color:#42586a;font-size:1.05rem;margin-bottom:2rem}
+p{margin-bottom:1rem;color:#42586a}
+
+.hero{position:relative;color:#fff;padding:6rem 0 5rem;overflow:hidden;background:radial-gradient(120% 90% at 75% 0%, rgba(27,108,168,.5), transparent 60%),linear-gradient(180deg,#0b243c,#071527)}
+.hero .compass{position:absolute;right:-140px;top:50%;width:560px;transform:translateY(-50%);opacity:.14;animation:spin 90s linear infinite;pointer-events:none}
+@keyframes spin{to{transform:translateY(-50%) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.hero .compass{animation:none}}
+.hero-inner{position:relative;z-index:2}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);text-transform:uppercase;font-weight:700;line-height:.95}
+.hero h1 span{display:block;color:var(--foam)}
+.hero p{color:#d7e5ef;max-width:46ch;margin:1.4rem 0 2rem;font-size:1.1rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.5rem;border-radius:2px;font-weight:600;text-transform:uppercase;font-size:.92rem;cursor:pointer;border:0;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:#25d366;color:#062b16}
+.btn-ghost{border:1px solid rgba(169,214,229,.5);color:#fff;background:none}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--sea);border-radius:2px;padding:1.8rem 1.5rem;transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(10,30,51,.1)}
+.card .num{font-size:.78rem;color:var(--brass);font-family:'Oswald';font-weight:600;letter-spacing:.1em}
+.card h3{font-size:1.15rem;color:var(--deep);text-transform:uppercase;margin:.5rem 0 .4rem}
+.card p{font-size:.92rem;margin:0}
+
+.feature-list{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.8rem;margin-top:1rem}
+.feature-list li{background:#fff;border:1px solid var(--line);border-radius:2px;padding:1rem 1.1rem;display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:#3a4d5c}
+.feature-list li::before{content:"⚓";color:var(--sea);font-size:.9rem;flex:none}
+
+.boats{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem;margin-top:1rem}
+.boat{background:#fff;border:1px solid var(--line);border-radius:3px;overflow:hidden;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s}
+.boat:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(10,30,51,.12)}
+.boat .thumb{aspect-ratio:16/10;background:linear-gradient(135deg,#123a5c,#1b6ca8);position:relative;display:grid;place-items:center}
+.boat .thumb svg{width:64px;opacity:.85}
+.boat .tag{position:absolute;top:.8rem;left:.8rem;background:var(--brass);color:#2a1e00;font-family:'Oswald';font-size:.7rem;font-weight:600;text-transform:uppercase;padding:.25rem .6rem;border-radius:2px}
+.boat .body{padding:1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.boat h3{font-size:1.15rem;color:var(--deep);text-transform:uppercase;margin-bottom:.3rem}
+.boat .specs{font-size:.82rem;color:#6a7a88;margin-bottom:.8rem}
+.boat .price{font-family:'Oswald';font-size:1.35rem;color:var(--sea);font-weight:600;margin-top:auto}
+.boat .price small{font-family:'Inter';font-size:.7rem;color:#8a99a6;display:block;font-weight:400}
+.mock-note{background:#fff6e0;border:1px dashed var(--brass);border-radius:3px;padding:.9rem 1.1rem;font-size:.88rem;color:#7a5c14;margin-bottom:1.6rem}
+
+.boe-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:2.5rem;align-items:center}
+@media(max-width:760px){.boe-grid{grid-template-columns:1fr}}
+.boe-visual{background:linear-gradient(180deg,#0f2f4f,#071527);border-radius:4px;aspect-ratio:4/3;position:relative;overflow:hidden;display:grid;place-items:center}
+.buoy{position:absolute;animation:bob 4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(-6px)}50%{transform:translateY(6px)}}
+@media(prefers-reduced-motion:reduce){.buoy{animation:none}}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+@media(max-width:760px){.contact-grid{grid-template-columns:1fr}}
+.info-item{display:flex;gap:.9rem;margin-bottom:1.5rem;align-items:flex-start}
+.info-item .ic{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#eef4f8;border:1px solid var(--line)}
+.info-item .lbl{font-family:'Oswald';font-size:.72rem;text-transform:uppercase;color:var(--sea);letter-spacing:.06em}
+.info-item a,.info-item span{color:#33475a}
+.map{border:0;width:100%;min-height:300px;border-radius:3px}
+
+.backdrop{display:none;position:fixed;inset:0;background:rgba(5,15,28,.55);z-index:35}
+@media(max-width:900px){
+  .sidebar{transform:translateX(-100%)}
+  .sidebar.open{transform:none}
+  .main{margin-left:0}
+  .topbar{display:flex}
+  .backdrop.show{display:block}
+}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="logo">Boat Service<b>F.lli Amato</b></div>
+      <div class="place">Brucoli · Siracusa</div>
+    </div>
+    <nav id="nav">
+      <a class="nav-link active" data-view="home">
+        <svg width="18" height="18" fill="none" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+      <a class="nav-link" data-view="storia">
+        <svg width="18" height="18" fill="none" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 012-2h12v18H6a2 2 0 01-2-2z"/><path d="M8 7h8M8 11h8"/></svg>La nostra storia</a>
+      <a class="nav-link" data-view="servizi">
+        <svg width="18" height="18" fill="none" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg>Servizi</a>
+      <a class="nav-link" data-view="officina">
+        <svg width="18" height="18" fill="none" stroke-width="1.8" viewBox="0 0 24 24"><path d="M14 7l3 3-8 8-4 1 1-4 8-8z"/><path d="M14 7l-2-2 3-3 2 2-3 3z"/></svg>Officina</a>
+      <a class="nav-link" data-view="vendita">
+        <svg width="18" height="18" fill="none" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 18l3-8h12l3 8"/><path d="M6 18h12"/><path d="M12 3v7"/></svg>Barche in vendita</a>
+      <a class="nav-link" data-view="boe">
+        <svg width="18" height="18" fill="none" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 2l3 8H9l3-8z"/><path d="M9 10h6l-1 6h-4l-1-6z"/><path d="M4 20c2-1 4 1 6 0s4-1 6 0 4 1 4 0"/></svg>Parco boe</a>
+      <a class="nav-link" data-view="contatti">
+        <svg width="18" height="18" fill="none" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Contatti</a>
+    </nav>
+    <div class="side-foot">
+      Tel. <a href="tel:+393331644252">333 1644252</a>
+      <a class="wa-mini" href="https://wa.me/393331644252" target="_blank" rel="noopener">
+        <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.3A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1112 20z"/></svg>WhatsApp</a>
+    </div>
+  </aside>
+
+  <div class="backdrop" id="backdrop"></div>
+
+  <div class="main">
+    <div class="topbar">
+      <button class="burger" id="burger" aria-label="Apri menu">
+        <svg width="26" height="26" fill="none" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <span class="logo">Boat Service F.lli Amato</span>
+    </div>
+
+    <section class="view active" id="view-home">
+      <div class="hero">
+        <svg class="compass" viewBox="0 0 200 200" fill="none" stroke="#a9d6e5" stroke-width="1.2">
+          <circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="78"/><circle cx="100" cy="100" r="30"/>
+          <path d="M100 4v192M4 100h192" stroke-width=".6"/>
+          <polygon points="100,14 112,100 100,186 88,100" fill="#a9d6e5" stroke="none" opacity=".9"/>
+          <polygon points="14,100 100,88 186,100 100,112" fill="#c9a34e" stroke="none" opacity=".7"/>
+        </svg>
+        <div class="wrap hero-inner">
+          <span class="eyebrow" style="color:var(--foam)">Cantiere nautico · nel cuore della Sicilia</span>
+          <h1>Boat Service<span>F.lli Amato</span></h1>
+          <p>Trasporto, varo, alaggio, rimessaggio e officina. Ci prendiamo cura della tua imbarcazione in ogni stagione, sulla costa siracusana.</p>
+          <div style="display:flex;gap:1rem;flex-wrap:wrap">
+            <a class="btn btn-wa" href="https://wa.me/393331644252?text=Salve,%20vi%20contatto%20dal%20sito" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
+            <button class="btn btn-ghost" data-goto="servizi">Scopri i servizi</button>
+          </div>
+        </div>
+      </div>
+      <div class="wrap section">
+        <span class="eyebrow">Benvenuti a bordo</span>
+        <h2 class="title">Un porto sicuro per la tua barca</h2>
+        <p class="lead">A Contrada Martello, a Brucoli, i fratelli Amato mettono a disposizione mezzi, spazi e mani esperte per ogni esigenza nautica: dal trasporto su strada al ricovero invernale, fino all'officina e al parco boe.</p>
+        <div class="grid">
+          <div class="card"><span class="num">01</span><h3>Trasporto</h3><p>Movimentazione di barche e gommoni su strada, in sicurezza.</p></div>
+          <div class="card"><span class="num">02</span><h3>Varo & Alaggio</h3><p>Messa in acqua e recupero con attrezzature dedicate.</p></div>
+          <div class="card"><span class="num">03</span><h3>Rimessaggio</h3><p>Ricovero custodito, anche per la stagione invernale.</p></div>
+          <div class="card"><span class="num">04</span><h3>Officina</h3><p>Manutenzione e assistenza tecnica per scafi e motori.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-storia">
+      <div class="wrap section">
+        <span class="eyebrow">Chi siamo</span>
+        <h2 class="title">La nostra storia</h2>
+        <p class="lead">Una realtà familiare nata dalla passione per il mare e cresciuta con chi lo vive ogni giorno.</p>
+        <p>Boat Service F.lli Amato nasce a Brucoli, nel cuore della costa siracusana, dall'esperienza di due fratelli cresciuti tra pontili, scafi e onde. Quello che è iniziato come aiuto ai diportisti del luogo è diventato negli anni un punto di riferimento per chi cerca cura e competenza.</p>
+        <p>Oggi il cantiere unisce mezzi moderni e un'attenzione artigianale: ogni imbarcazione affidata alle nostre mani viene trattata come se fosse la nostra. Trasporto, varo, alaggio, rimessaggio, officina e parco boe: tutto in un unico posto, gestito con serietà e passione.</p>
+        <p><em>(Testo provvisorio — mandami la storia vera del cantiere e la personalizzo.)</em></p>
+      </div>
+    </section>
+
+    <section class="view" id="view-servizi">
+      <div class="wrap section">
+        <span class="eyebrow">Cosa facciamo</span>
+        <h2 class="title">Servizi</h2>
+        <p class="lead">Tutto ciò di cui la tua imbarcazione ha bisogno, in un unico cantiere.</p>
+        <div class="grid">
+          <div class="card"><span class="num">01</span><h3>Trasporto imbarcazioni</h3><p>Trasporto su strada di barche e gommoni con mezzi dedicati.</p></div>
+          <div class="card"><span class="num">02</span><h3>Noleggio barche e gommoni</h3><p>Una flotta pronta per goderti il mare siracusano.</p></div>
+          <div class="card"><span class="num">03</span><h3>Varo e alaggio</h3><p>Messa in acqua e recupero dello scafo in sicurezza.</p></div>
+          <div class="card"><span class="num">04</span><h3>Rimessa</h3><p>Spazio custodito per la sosta della tua barca.</p></div>
+          <div class="card"><span class="num">05</span><h3>Ricovero invernale</h3><p>Protezione e custodia durante la stagione fredda.</p></div>
+          <div class="card"><span class="num">06</span><h3>Parco boe</h3><p>Ormeggio su boa in zona riparata e sorvegliata.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-officina">
+      <div class="wrap section">
+        <span class="eyebrow">Assistenza tecnica</span>
+        <h2 class="title">Officina</h2>
+        <p class="lead">Manutenzione, riparazione e preparazione della tua imbarcazione, con personale qualificato.</p>
+        <ul class="feature-list">
+          <li>Manutenzione motori entrobordo e fuoribordo</li>
+          <li>Controllo e sostituzione giunti cardanici e trasmissioni</li>
+          <li>Antivegetativa e trattamento carena</li>
+          <li>Riparazioni vetroresina e gelcoat</li>
+          <li>Impianti elettrici ed elettronica di bordo</li>
+          <li>Tagliandi e messa a punto pre-stagione</li>
+        </ul>
+        <p style="margin-top:1.6rem"><em>(Elenco indicativo — dimmi quali lavorazioni offrite davvero e lo aggiorno.)</em></p>
+      </div>
+    </section>
+
+    <section class="view" id="view-vendita">
+      <div class="wrap section">
+        <span class="eyebrow">Usato selezionato</span>
+        <h2 class="title">Barche in vendita</h2>
+        <div class="mock-note">⚓ Annunci dimostrativi — sostituiremo con le imbarcazioni reali (foto, prezzi e schede) quando me le invii.</div>
+        <div class="boats">
+          <article class="boat">
+            <div class="thumb"><span class="tag">Usato</span><svg viewBox="0 0 64 40" fill="#a9d6e5"><path d="M6 26h52l-8 10H14L6 26z"/><path d="M30 6l14 18H18L30 6z" opacity=".7"/></svg></div>
+            <div class="body"><h3>Gommone 6.20 m</h3><div class="specs">2019 · Fuoribordo 150 CV · Ore 210</div><div class="price">€ 28.500 <small>Trattabili · IVA inclusa</small></div></div>
+          </article>
+          <article class="boat">
+            <div class="thumb"><span class="tag">Occasione</span><svg viewBox="0 0 64 40" fill="#a9d6e5"><path d="M6 26h52l-8 10H14L6 26z"/><path d="M30 6l14 18H18L30 6z" opacity=".7"/></svg></div>
+            <div class="body"><h3>Cabinato 7.50 m</h3><div class="specs">2015 · Entrobordo diesel · 4 posti letto</div><div class="price">€ 42.000 <small>Trattabili</small></div></div>
+          </article>
+          <article class="boat">
+            <div class="thumb"><span class="tag">Nuovo arrivo</span><svg viewBox="0 0 64 40" fill="#a9d6e5"><path d="M6 26h52l-8 10H14L6 26z"/><path d="M30 6l14 18H18L30 6z" opacity=".7"/></svg></div>
+            <div class="body"><h3>Open 5.80 m</h3><div class="specs">2021 · Fuoribordo 100 CV · Carrello incluso</div><div class="price">€ 19.900 <small>Pronta consegna</small></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-boe">
+      <div class="wrap section">
+        <span class="eyebrow">Ormeggio</span>
+        <h2 class="title">Parco boe</h2>
+        <div class="boe-grid">
+          <div>
+            <p class="lead">Ormeggio su boa in una zona riparata e sorvegliata della costa di Brucoli, ideale per lasciare la barca in acqua in sicurezza durante la stagione.</p>
+            <p>Gestiamo il posizionamento, la manutenzione dei corpi morti e l'assistenza all'ormeggio. Disponibilità di boe per diverse taglie di imbarcazione, con servizio di trasbordo a terra su richiesta.</p>
+            <a class="btn btn-wa" style="margin-top:.6rem" href="https://wa.me/393331644252?text=Salve,%20vorrei%20informazioni%20sul%20parco%20boe" target="_blank" rel="noopener">Chiedi disponibilità</a>
+          </div>
+          <div class="boe-visual">
+            <svg class="buoy" width="90" viewBox="0 0 60 80" fill="none">
+              <path d="M30 6l9 20H21l9-20z" fill="#c9a34e"/>
+              <path d="M21 26h18l-3 16H24l-3-16z" fill="#e23b3b"/>
+              <circle cx="30" cy="34" r="3" fill="#fff"/>
+              <path d="M10 58c4-2 6 2 10 0s6-2 10 0 6 2 10 0 6-2 10 0" stroke="#a9d6e5" stroke-width="2"/>
+              <path d="M8 66c4-2 6 2 10 0s6-2 10 0 6 2 10 0 6-2 10 0" stroke="#5a8fb0" stroke-width="2"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-contatti">
+      <div class="wrap section">
+        <span class="eyebrow">Parliamone</span>
+        <h2 class="title">Contatti</h2>
+        <div class="contact-grid">
+          <div>
+            <div class="info-item"><span class="ic"><svg width="19" height="19" fill="none" stroke="#1b6ca8" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><span class="lbl">Dove siamo</span><span>Contrada Martello — Brucoli (SR)</span></div></div>
+            <div class="info-item"><span class="ic"><svg width="19" height="19" fill="none" stroke="#1b6ca8" stroke-width="1.8" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012 4.2 2 2 0 014 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.6a2 2 0 01-.5 2.1L8 9.6a16 16 0 006 6l1.2-1.1a2 2 0 012.1-.5c.8.3 1.7.5 2.6.6a2 2 0 011.7 2z"/></svg></span><div><span class="lbl">Telefono / WhatsApp</span><a href="tel:+393331644252">333 1644252</a></div></div>
+            <div class="info-item"><span class="ic"><svg width="19" height="19" fill="none" stroke="#1b6ca8" stroke-width="1.8" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg></span><div><span class="lbl">Email</span><a href="mailto:INSERISCI@EMAIL.it">INSERISCI@EMAIL.it</a></div></div>
+            <div class="info-item"><span class="ic"><svg width="19" height="19" fill="none" stroke="#1b6ca8" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><span class="lbl">Orari</span><span>Lun–Sab · 8:00–19:00</span></div></div>
+            <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:.5rem">
+              <a class="btn btn-wa" href="https://wa.me/393331644252?text=Salve,%20vi%20contatto%20dal%20sito" target="_blank" rel="noopener">WhatsApp</a>
+              <a class="btn btn-ghost" style="border-color:#1b6ca8;color:#1b6ca8" href="mailto:INSERISCI@EMAIL.it">Email</a>
+            </div>
+          </div>
+          <iframe class="map" loading="lazy" title="Mappa Contrada Martello, Brucoli" src="https://www.google.com/maps?q=Contrada+Martello,+Brucoli+Siracusa&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<script>
+const nav = document.getElementById('nav');
+const links = [...document.querySelectorAll('.nav-link')];
+const views = [...document.querySelectorAll('.view')];
+const sidebar = document.getElementById('sidebar');
+const backdrop = document.getElementById('backdrop');
+function show(view){
+  links.forEach(l=>l.classList.toggle('active', l.dataset.view===view));
+  views.forEach(v=>v.classList.toggle('active', v.id==='view-'+view));
+  window.scrollTo({top:0});
+  closeMenu();
+  if(location.hash!=='#'+view) history.replaceState(null,'','#'+view);
+}
+nav.addEventListener('click', e=>{
+  const link = e.target.closest('.nav-link');
+  if(link) show(link.dataset.view);
+});
+document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.goto)));
+const burger = document.getElementById('burger');
+function openMenu(){sidebar.classList.add('open');backdrop.classList.add('show')}
+function closeMenu(){sidebar.classList.remove('open');backdrop.classList.remove('show')}
+burger.addEventListener('click',openMenu);
+backdrop.addEventListener('click',closeMenu);
+const start = location.hash.replace('#','');
+if(start && document.getElementById('view-'+start)) show(start);
+</script>
+</body>
+</html>
